@@ -38,6 +38,9 @@ pnpm-debug.log*
 !.env.example
 keys
 
+# Agent scratch space (see root AGENTS.md) — never commit, at any depth
+Temp/
+
 # OS junk
 .DS_Store
 Thumbs.db

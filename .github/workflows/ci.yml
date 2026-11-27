@@ -3,6 +3,12 @@
 # No lockfile is committed, so `npm install` rather than `npm ci`.
 # The package publishes its TypeScript sources (main/types/exports ->
 # src/index.ts): there is no build step, only the vitest run.
+# `npm install` pulls the package's single dependency (@presource/core, "*" ->
+# the published TypeScript sources) from the public registry; inside the
+# monorepo the same specifier resolves through the workspace symlink instead.
+# The test environment is node (vitest.config.ts sets `environment: 'node'`):
+# workspace discovery is fs-only and the nexus engine suites are pure
+# functions, so no jsdom/happy-dom package is required here.
 
 name: CI
 

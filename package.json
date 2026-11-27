@@ -26,7 +26,12 @@
     },
     "author": "NQQT",
     "license": "ISC",
+    "dependencies": {
+        "@presource/core": "*"
+    },
     "devDependencies": {
-        "@vitest/coverage-v8": "^4.1.12"
+        "@types/node": "^25.9.1",
+        "@vitest/coverage-v8": "^4.1.12",
+        "vitest": "^4.1.12"
     }
 }
