@@ -5,7 +5,7 @@
  *
  * 1. **Values are keyed, not an array.** ComfyUI serializes widget state as an
  *    ordered `widgets_values` array (see `WorkflowNode.widgets_values`,
- *    packages/underload/comfy/src/comfy/node-structure.ts:243), which is
+ *    packages/presource/comfy/src/node/node-structure.ts:243), which is
  *    index-fragile. Nexus normalizes everything into `{ [id]: { data } }` —
  *    the same shape ComfyUI's execution-time `ApiPromptNode.inputs` uses
  *    (node-structure.ts:519).

@@ -20,7 +20,7 @@
  *   becomes ONE edge: target = the owning node with targetHandle = the value
  *   key; source = the linked node with sourceHandle = `out-<sourceKey>`.
  * - Position comes from `node.meta.pos` ([x, y] — mirrors ComfyUI's
- *   `WorkflowNode.pos`, packages/underload/comfy/src/comfy/node-structure.ts:207);
+ *   `WorkflowNode.pos`, packages/presource/comfy/src/node/node-structure.ts:207);
  *   absent/invalid positions fall back to a deterministic 3-column grid
  *   (grid slot = enumeration index, so output is stable for a stable tree).
  * - Size comes from `node.meta.size` ([width, height]) seeded into the

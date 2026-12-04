@@ -2,7 +2,7 @@
  * Nexus tree — a collection of nexus nodes keyed by unique node id.
  *
  * Mirrors ComfyUI's API prompt structure (`ApiPrompt`,
- * packages/underload/comfy/src/comfy/node-structure.ts:529): a flat dict
+ * packages/presource/comfy/src/node/node-structure.ts:529): a flat dict
  * `Record<string, node>` where the node id is the key. Uniqueness is therefore
  * structural — one id maps to exactly one node; adding another node under an
  * existing id REPLACES it (upsert semantics, mirroring the upsert branch of
